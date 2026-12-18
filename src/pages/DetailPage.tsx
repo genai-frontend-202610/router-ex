@@ -27,7 +27,7 @@ const DetailPage = ({onAdd}:DetailPageProps) => {
   return (
     <>
       <p className="back">
-        <Link to={-1}>‹ 메뉴로 돌아가기</Link>
+        <Link to="/">‹ 메뉴로 돌아가기</Link>
       </p>
       <section className='detail'>
         <p className="image" style={{backgroundColor:menu.color}}>
